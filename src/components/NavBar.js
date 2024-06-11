@@ -22,7 +22,14 @@ export default class NavBar extends Component {
                     <FaAlignRight className='nav-icon'/>
                 </button>
             </div>
-            <ul className={this.state.isOpen?"nav-links show-nav":"nav-links"}></ul>
+            <ul className={this.state.isOpen ? "nav-links show-nav" : "nav-links"}>
+              <li>
+                <Link to="/">Home</Link>
+              </li>
+              <li>
+                <Link to="Rooms">Rooms</Link>
+              </li>
+            </ul>
         </div>
       </nav>
     )
