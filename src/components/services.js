@@ -34,15 +34,16 @@ export default class services extends Component {
   render() {
     return (
       <section className='services'>
-        <Title title="services" />
-        <div className="services-center">
-            {this.state.services.map((item,index) =>{
-                return <article key={index} className='service'>
-                    <span>{item.title}</span>
-                    <span>{item.info}</span>
-                </article>
-            })}
-        </div>
+            <Title title="services" />
+            <div className="services-center">
+                {this.state.services.map((item,index) =>{
+                    return (<article key={index} className='service'>
+                        <h6>{item.title}</h6>
+                        <p>{item.info}</p>
+                    </article>
+                    );
+                })}
+            </div>
       </section>
     )
   }
